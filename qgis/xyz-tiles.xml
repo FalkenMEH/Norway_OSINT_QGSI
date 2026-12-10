@@ -1,0 +1,8 @@
+<!DOCTYPE connections>
+<qgsXYZTilesConnections version="1.0">
+  <xyztiles name="NO Kartverket – Topo" url="https://cache.kartverket.no/v1/wmts/1.0.0/topo/default/webmercator/{z}/{y}/{x}.png" zmin="0" zmax="18" authcfg="" username="" password="" referer="" tilePixelRatio="0"/>
+  <xyztiles name="NO Kartverket – Topo gråtone" url="https://cache.kartverket.no/v1/wmts/1.0.0/topograatone/default/webmercator/{z}/{y}/{x}.png" zmin="0" zmax="18" authcfg="" username="" password="" referer="" tilePixelRatio="0"/>
+  <xyztiles name="NO Kartverket – Topo raster" url="https://cache.kartverket.no/v1/wmts/1.0.0/toporaster/default/webmercator/{z}/{y}/{x}.png" zmin="0" zmax="18" authcfg="" username="" password="" referer="" tilePixelRatio="0"/>
+  <xyztiles name="NO Kartverket – Sjøkart raster" url="https://cache.kartverket.no/v1/wmts/1.0.0/sjokartraster/default/webmercator/{z}/{y}/{x}.png" zmin="0" zmax="18" authcfg="" username="" password="" referer="" tilePixelRatio="0"/>
+  <xyztiles name="World EOX – Sentinel-2 cloudless 2024" url="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpg" zmin="0" zmax="14" authcfg="" username="" password="" referer="" tilePixelRatio="0"/>
+</qgsXYZTilesConnections>

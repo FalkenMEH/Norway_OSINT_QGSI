@@ -1,0 +1,106 @@
+section,group,name,description,kind,access,address
+Norwegian base maps and nautical charts,,Topografisk norgeskart (cache),"Four layers: Topo (colour), Topo (greyscale), Topo (raster) and Sjøkartraster. Built from N50–N2000, FKB, height and depth data",WMTS,Open,https://cache.kartverket.no/v1/wmts/1.0.0/WMTSCapabilities.xml
+Norwegian base maps and nautical charts,,Topografisk norgeskart (cache) – alternative form,Use if the address above fails,WMTS,Open,https://cache.kartverket.no/v1/service?service=WMTS&request=GetCapabilities
+Norwegian base maps and nautical charts,,Topografisk norgeskart (cache) – as XYZ,Fast tiles in web mercator; swap topo for topograatone or toporaster,XYZ,Open,https://cache.kartverket.no/v1/wmts/1.0.0/topo/default/webmercator/{z}/{y}/{x}.png
+Norwegian base maps and nautical charts,,Topografisk Norgeskart WMS,"Same map as a WMS, CC BY 4.0",WMS,Open,https://wms.geonorge.no/skwms1/wms.topo?service=wms&request=getcapabilities
+Norwegian base maps and nautical charts,,Topografisk Norgeskart gråtone WMS,Greyscale version: good under coloured case data,WMS,Open,https://wms.geonorge.no/skwms1/wms.topograatone?service=wms&request=getcapabilities
+Norwegian base maps and nautical charts,,Sjøkart – raster,"Main chart series, normally 1:50,000, from the Swedish border to Grense-Jakobselv",WMS,Open,https://wms.geonorge.no/skwms1/wms.sjokartraster2?service=wms&version=1.3.0&request=getcapabilities
+Norwegian base maps and nautical charts,,Sjøkart – dybdedata,"Depth contours and depth areas, free to use",WMS,Open,https://wms.geonorge.no/skwms1/wms.dybdedata2?service=WMS&request=GetCapabilities
+Norwegian base maps and nautical charts,,Sjøkart – maritim infrastruktur,"Quays, piers and other coastal infrastructure as objects",WFS,Open,https://wfs.geonorge.no/skwms1/wfs.maritiminfrastruktur?service=WFS&request=GetCapabilities
+Norwegian base maps and nautical charts,,Norges maritime grenser,"Baseline, 12 nm territorial limit, 200 nm limit, internal waters",WMS,Open,https://wms.geonorge.no/skwms1/wms.nmg?service=wms&request=getcapabilities
+Norwegian base maps and nautical charts,,Electronic nautical charts (ENC),Official navigation charts,WMS,Norge digitalt,https://wms.geonorge.no/skwms1/wms.ecc_enc?service=WMS&request=GetCapabilities
+Aerial and historical imagery,,Norge i bilder – ortofoto,Newest aerial photo mosaic for all of Norway,WMS,Norge digitalt,https://wms.geonorge.no/skwms1/wms.nib?service=WMS&request=GetCapabilities
+Aerial and historical imagery,,Norge i bilder – prosjekter,Each photo project (year and area) as its own layer. Use it to compare dates,WMS,Norge digitalt,https://wms.geonorge.no/skwms1/wms.nib-prosjekter?SERVICE=WMS&REQUEST=GetCapabilities
+Aerial and historical imagery,,Norge i bilder – web mercator,The mosaic as fast tiles,WMTS,Norge digitalt,https://tilecache.norgeibilder.no/wmts/webmercator?SERVICE=WMTS&REQUEST=GetCapabilities
+Aerial and historical imagery,,NIB-ortofoto-prosjekt (QGIS plugin by NIBIO),"Fetches every orthophoto, satellite and infrared project inside your map view as separate layers",Plugin,Norge digitalt,"Install from Plugins → Manage and Install Plugins. The project must be in UTM 32, 33 or 35"
+Aerial and historical imagery,,norgeibilder.no,"Viewer with current and historical aerial photos, including thousands of scanned photos from the 1940s on",Web only,Open,https://www.norgeibilder.no
+Aerial and historical imagery,,Historiske kart,"Georeferenced historical county maps (amtskart), mostly 1870–1920, plus first-edition economic map sheets",WMS,Open,https://wms.geonorge.no/skwms1/wms.historiskekart?request=GetCapabilities&service=WMS
+Aerial and historical imagery,,N5 raster,"Older 1:5,000 map sheets, listed with the historical maps",WMS,Open,https://wms.geonorge.no/skwms1/wms.n5raster2?service=wms&request=getcapabilities
+Elevation and terrain,,hoydedata.no,"Download DTM and DOM at 1 m as GeoTIFF, plus laser point clouds (LAZ). Draw an area and order it",Download,Open,https://hoydedata.no
+Elevation and terrain,,Height data ATOM feed,"The same data as fixed 15 km tiles, good for scripts",Download,Open,https://nedlasting.geonorge.no/geonorge/ATOM/hoydedata/Hoydedata_ServiceFeed.atom
+Elevation and terrain,,DTM seamless,"Real height values (not a picture) in best available resolution, streamed into QGIS",WCS,Open,https://wcs.geonorge.no/skwms1/wcs.hoyde-dtm_somlos
+Elevation and terrain,,DOM seamless,Surface heights including buildings and vegetation,WCS,Open,https://wcs.geonorge.no/skwms1/wcs.hoyde-dom_somlos
+Elevation and terrain,,DTM per UTM zone,National DTM in zone 32 (Trøndelag and south),WCS,Open,https://wcs.geonorge.no/skwms1/wcs.hoyde-dtm-nhm-25832?service=wcs&request=getcapabilities
+Elevation and terrain,,DOM per UTM zone,National DOM in zone 33 (whole country),WCS,Open,https://wcs.geonorge.no/skwms1/wcs.hoyde-dom-nhm-25833?service=wcs&request=getcapabilities
+Elevation and terrain,,DTM prosjekt WMS,"Per scan project: colour height, hillshade, slope in degrees and percent",WMS,Open,https://wms.geonorge.no/skwms1/wms.hoyde-dtm-prosjekt?request=GetCapabilities&service=WMS
+Elevation and terrain,,DTM lokal høyde gråtone,"Local relief: hollows dark, bumps light. Shows ditches, paths, tracks and disturbed ground under forest",WMS,Open,https://wms.geonorge.no/skwms1/wms.hoyde-dtm-lokal-hoyde-graatone?request=GetCapabilities&service=WMS
+Elevation and terrain,,Topobathy terrain model,Hillshade over land and sea floor together (zone 32 shown; 25833 and 25835 versions exist),WMS,Open,https://wms.geonorge.no/skwms1/wms.hoyde-dtm-nhm-topobathy-25832?request=getcapabilities&service=wms
+Elevation and terrain,,Sea floor shadow relief,"Seabed hillshade, best in northern Norway",WMS,Open,https://wms.geonorge.no/skwms1/wms.havbunnraster3?service=WMS&request=GetCapabilities
+"Addresses, place names, property and buildings",,Adresse REST-API,"Search official addresses by text (sok), or find addresses within a radius of a point, sorted by distance (punktsok). Updated daily from the Matrikkel",API,Open,https://ws.geonorge.no/adresser/v1
+"Addresses, place names, property and buildings",,Kartverket adresse-API (QGIS plugin by Morten Sickel),"Runs address searches from inside QGIS and adds the results as points; max 10,000 per search",Plugin,Open,Plugins → Manage and Install Plugins
+"Addresses, place names, property and buildings",,Matrikkelen – Adresse,"Every official address as points, also at apartment level (leilighetsnivå), with yearly historical versions",Download / WFS,Open,"Geonorge download page for ""Matrikkelen - Adresse"""
+"Addresses, place names, property and buildings",,Matrikkelkart WMS,"Property boundaries, building points and addresses drawn together",WMS,Open,https://wms.geonorge.no/skwms1/wms.matrikkelkart?service=wms&request=getcapabilities
+"Addresses, place names, property and buildings",,Matrikkelen Enkel WMS,Simple property map from the daily extract,WMS,Open,https://wms.geonorge.no/skwms1/wms.matrikkel?service=wms&request=getcapabilities
+"Addresses, place names, property and buildings",,Matrikkelen – Eiendomskart Teig,"Property parcels as objects you can select and join, plus yearly versions back to 2020",WFS / Download,Open,https://wfs.geonorge.no/skwms1/wfs.matrikkelen-eiendomskart-teig?Service=WFS&Request=GetCapabilities
+"Addresses, place names, property and buildings",,MatrikkelAPI,"Full register: buildings, units, owners",API,Norge digitalt (agreement),Through Kartverket agreement
+"Addresses, place names, property and buildings",,Stedsnavn API,"Search the official place-name register; returns the first 5,000 hits",API,Open,https://ws.geonorge.no/stedsnavn/v1
+"Addresses, place names, property and buildings",,Stedsnavn WFS,All place names with full details as objects,WFS,Open,https://wfs.geonorge.no/skwms1/wfs.stedsnavn50?service=WFS&version=2.0.0&request=GetCapabilities
+"Addresses, place names, property and buildings",,INSPIRE Geographical Names,Place names as a map layer,WMS,Open,https://wms.geonorge.no/skwms1/wms.inspire_gn?service=WMS&version=1.3.0&request=GetCapabilities
+"Addresses, place names, property and buildings",,FKB-Bygning,Detailed building outlines,WMS / Download,Norge digitalt,"Geonorge kartkatalog, ""FKB-Bygning"""
+Boundaries and statistics,,Politisoner og -distrikter,"Police districts, main police zones and police zones",WMS,Open (CC0),https://wms.geonorge.no/skwms1/wms.politisonerdistrikter?request=GetCapabilities&service=WMS
+Boundaries and statistics,,Politisoner og -distrikter,The same as objects you can select and join,WFS,Open (CC0),https://wfs.geonorge.no/skwms1/wfs.politisonerdistrikter?service=WFS&Version=2.0.0&request=GetCapabilities
+Boundaries and statistics,,Administrative enheter,"Counties, municipalities, national and territorial borders; current, future and historical",WMS,Open,https://wms.geonorge.no/skwms1/wms.adm_enheter2?service=wms&request=GetCapabilities
+Boundaries and statistics,,Administrative enheter kommuner / fylker,"Download as GeoJSON and other formats, CC BY 4.0, with historical versions",Download,Open,"Geonorge download page, ""Administrative enheter kommuner"""
+Boundaries and statistics,,Statistiske enheter grunnkretser,"Basic statistical units, the smallest areas SSB reports on",WMS,Open,https://wms.geonorge.no/skwms1/wms.grunnkretser?request=GetCapabilities&service=WMS
+Boundaries and statistics,,Befolkning på rutenett,"Residents per 250 m, 1 km and 5 km square, every year since 2001. The 1 km grid adds men, women and average age. NLOD",WMS,Open,https://kart.ssb.no/api/mapserver/v1/wms/befolkning_paa_rutenett?service=WMS&version=1.3.0&request=GetCapabilities
+Boundaries and statistics,,SSB WFS,"All SSB map datasets as objects, including previous years",WFS,Open,https://ogc.ssb.no/wfs.ashx?request=GetCapabilities&service=WFS
+Boundaries and statistics,,kart.ssb.no,"SSB's map portal: population, buildings, dwellings and businesses on grids, plus urban settlements (tettsteder)",Web / Download,Open,https://kart.ssb.no
+Boundaries and statistics,,Sivilforsvarsdistrikter and other DSB data,Civil defence districts and DSB's other open layers,WFS,Open,https://ogc.dsb.no/wfs.ashx?SERVICE=WFS&REQUEST=GetCapabilities
+"Roads, traffic and public transport",,NVDB API Les v4,"The national road database: roads, speed limits, tunnels, bridges and hundreds of other object types. NLOD",API,Open,https://nvdbapiles.atlas.vegvesen.no/
+"Roads, traffic and public transport",,Vegkart,"Browser view of NVDB. Search an object type, filter by area, export to CSV",Web,Open,https://vegkart.atlas.vegvesen.no
+"Roads, traffic and public transport",,NVDB Les (QGIS plugin),Reads NVDB objects straight into QGIS,Plugin,Open,"Plugins → Manage and Install Plugins, search ""NVDB"""
+"Roads, traffic and public transport",,Trafikkdata API,"Counts per hour at traffic registration points on state, county and some municipal roads. NLOD",API,Open,https://trafikkdata-api.atlas.vegvesen.no/
+"Roads, traffic and public transport",,trafikkdata.no,The same counts in map and tables,Web,Open,https://trafikkdata.no
+"Roads, traffic and public transport",,Webkamera (CCTV),"Position and latest image of Statens vegvesen's road cameras, mostly at mountain passes, ferry quays and busy towns",DATEX / WMS / WFS,Account,https://datex-server-get-v3-1.atlas.vegvesen.no/datexapi/GetCCTVSiteTable/pullsnapshotdata
+"Roads, traffic and public transport",,Entur stop places (NSR),"Every public transport stop in Norway, updated daily, as NeTEx or GTFS",Download,Open,https://developer.entur.no/open-data/stops
+"Roads, traffic and public transport",,Entur timetables,"All routes and departures, NeTEx and GTFS",Download,Open,https://developer.entur.no/open-data/timetable
+"Roads, traffic and public transport",,stoppested.entur.org,Browser view of the stop register,Web,Open,https://stoppested.entur.org
+Maritime and aviation,Ships,Kystdatahuset,"Historical AIS: ship positions and tracks, searchable and downloadable",Web / Download,Open,https://kystdatahuset.no
+Maritime and aviation,Ships,"AIS download, 12 nm from baseline",Ship positions inside a drawn area as CSV,Download,Open,https://ais-public.kystverket.no/ais-download/
+Maritime and aviation,Ships,NAIS,Kystverket's live and historical AIS viewer,Web,Open,https://nais.kystverket.no
+Maritime and aviation,Ships,BarentsWatch AIS API,Live positions and recent tracks for scripts; open data covers the last 14 days,API,Account,https://developer.barentswatch.no/docs/AIS/live-ais-api
+Maritime and aviation,Ships,Full AIS (closed component),"All AIS data, mainly shared with public authorities; apply with a stated purpose",Data access,Application,https://kystverket.no/en/navigation-and-monitoring/ais/access-to-ais-data
+Maritime and aviation,Ships,Kystverket WMS,"Fairways, fishing harbours, ISPS port facilities, anchorage areas, pilot boarding, emergency depots",WMS,Open,https://services.kystverket.no/wms.ashx?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities
+Maritime and aviation,Ships,BarentsWatch WFS,Coast and ocean layers as objects,WFS,Open,https://geo.barentswatch.no/geoserver/bw/ows?request=GetCapabilities&service=WFS
+Maritime and aviation,Aircraft and drones,Lufthavnpunkt Avinor,Reference point for every Avinor airport,WFS,Open,https://wfs.geonorge.no/skwms1/wfs.lufthavnpunkt_avinor?Service=WFS&Request=GetCapabilities
+Maritime and aviation,Aircraft and drones,Avinor noise zones and restriction plans,Approach noise zones and obstacle surfaces around airports,WMS / Download,Open,"Geonorge kartkatalog, search ""Avinor"""
+Maritime and aviation,Aircraft and drones,Avidrone,"Where drones may fly, airport zones and contact details",Web,Open,https://avidrone.avinor.no
+Maritime and aviation,Aircraft and drones,adsb.lol history,"Every ADS-B track for a day, one file per aircraft, ODbL",Download,Open,https://github.com/adsblol/globe_history_2026
+Maritime and aviation,Aircraft and drones,OpenSky history database,Research-grade ADS-B history,Database,Account (approval),https://opensky-network.org
+Telecom and power,Mobile network,Operator cell list,"Cell ID, position, azimuth and sector for the cells in your case data",Case material,Legal process,From the operator
+Telecom and power,Mobile network,Finnsenderen,"Nkom's address search for nearby base stations. An older service, so check it is still online",Web,Open,https://www.finnsenderen.no
+Telecom and power,Mobile network,Nkom statistics,"Coverage and subscription figures by service, as XLSX and CSV",Download,Open,https://nkom.no/statistikk/nedlasting-av-datasett
+Telecom and power,Mobile network,OpenCelliD,"Crowd-sourced cell positions worldwide, CC BY-SA 4.0; free API key needed to download",Download,Account,https://opencellid.org
+Telecom and power,Mobile network,CellMapper,Crowd-sourced coverage and tower map,Web,Open,https://www.cellmapper.net/map
+Telecom and power,Power and energy,NVE Nettanlegg,"Overhead lines, sea cables, transformer stations and masts in the transmission, regional and high-voltage distribution grid (not low voltage). NLOD",WMS / WFS / Download,Open,"Search ""Nettanlegg"" in https://kartkatalog.nve.no/#wms"
+Telecom and power,Power and energy,NVE Vindkraft,Wind power plants and turbines,WMS,Open,https://nve.geodataonline.no/arcgis/services/Vindkraft2/MapServer/WmsServer?request=GetCapabilities&service=WMS
+Telecom and power,Power and energy,NVE Vannkraft,"Hydropower plants, dams and reservoirs",WMS,Open,https://nve.geodataonline.no/arcgis/services/Vannkraft1/MapServer/WmsServer?request=GetCapabilities&service=WMS
+"Weather, daylight and environment",,Frost API,"Historical observations: temperature, precipitation, wind and more, down to 10-minute resolution at many stations. Free client ID with an email address",API,Account,https://frost.met.no
+"Weather, daylight and environment",,Seklima,"The same observations in a browser, with export",Web,Open,https://seklima.met.no
+"Weather, daylight and environment",,Sunrise 3.0,"Sunrise, sunset, solar noon and midnight with the sun's elevation and azimuth, for any position and date; moon too",API,Open,https://api.met.no/weatherapi/sunrise/3.0/sun?lat=60.88&lon=11.56&date=2026-12-10&offset=+01:00
+"Weather, daylight and environment",,NOAA Solar Calculator,"Sun elevation and azimuth at any minute, for shadow checks",Web,Open,https://gml.noaa.gov/grad/solcalc/
+"Weather, daylight and environment",,Statens vegvesen road weather,"Measured weather at road weather stations, with station positions",DATEX,Account,https://datex-server-get-v3-1.atlas.vegvesen.no/datexapi/GetMeasurementWeatherSiteTable/pullsnapshotdata
+"Weather, daylight and environment",,NIBIO AR50,"Land cover for all of Norway: forest, bog, farmland, open land",WMS,Open,https://wms.nibio.no/cgi-bin/ar50?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities
+"Weather, daylight and environment",,NIBIO FKB-AR5,"Detailed land cover at 1:5,000 below the tree line",WMS / Download,Norge digitalt,"Geonorge kartkatalog, ""FKB-AR5"""
+"Weather, daylight and environment",,Kilden,"NIBIO's map viewer with land cover, forest and agricultural properties",Web,Open,https://kilden.nibio.no
+"Weather, daylight and environment",,NVE map services,"Flood zones, landslide and avalanche hazard, rivers and lakes",WMS,Open (NLOD),https://kartkatalog.nve.no/#wms
+Places where children are,,Skoler WFS,"All primary, lower secondary and upper secondary schools, public and private, with address and pupil numbers",WFS,Open,https://wfs.geonorge.no/skwms1/wfs.grunnskoler_vgs?Service=WFS&Request=GetCapabilities
+Places where children are,,Grunnskoler / Videregående skoler,"The same as downloads (GDB, SQL, GML, SOSI)",Download,Open,"Geonorge download page, ""Grunnskoler"""
+Places where children are,,Barnehager,"Every kindergarten with position and contact details, from barnehagefakta.no",WFS / Download,Open,"Geonorge kartkatalog, ""Barnehager"""
+Places where children are,,Nasjonalt skoleregister (NSR) API,"The school register itself, NLOD",API,Open,https://data-nsr.udir.no
+Places where children are,,Nasjonalt barnehageregister (NBR) API,"The kindergarten register, NLOD",API,Open,https://data-nbr.udir.no
+Places where children are,,Barnehagefakta API,"Address, position and key figures for each kindergarten",API,Open,https://www.barnehagefakta.no/swagger
+Places where children are,,Nasjonalt register for SFO (NFR),Before- and after-school care facilities,Web / API,Open,https://nfr.udir.no
+Worldwide sources,Imagery,Esri World Imagery Wayback,Every published version of Esri's world imagery since 20 February 2014,WMTS,Open (Esri terms),https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/WMTS/1.0.0/WMTSCapabilities.xml
+Worldwide sources,Imagery,Wayback Explorer (QGIS plugin),"Timeline slider over all Wayback releases; adds any release as a layer and streams only, as Esri's terms require",Plugin,Open,Plugins → Manage and Install Plugins
+Worldwide sources,Imagery,Sentinel-2 cloudless (EOX),"Cloud-free yearly mosaic of the world from Sentinel-2, one per year from 2018. Free for non-commercial use with attribution",WMTS,Open,https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml
+Worldwide sources,Imagery,Sentinel-2 cloudless (EOX) – as XYZ,Swap 2024 for another year,XYZ,Open,https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpg
+Worldwide sources,Imagery,Copernicus Browser,"Individual dated Sentinel-1 and Sentinel-2 scenes, every few days, for checking what changed between two dates",Web,Account (free),https://browser.dataspace.copernicus.eu
+Worldwide sources,Elevation,Copernicus DEM GLO-30,"30 m surface model of the world, including buildings and vegetation. Free licence worldwide except Armenia and Azerbaijan",Download,Open,"s3://copernicus-dem-30m/ (no AWS account needed), or OpenTopography"
+Worldwide sources,"Objects: buildings, places, roads",OpenStreetMap via QuickOSM,"Any OSM object by key and value, e.g. leisure=playground, man_made=surveillance (mapped CCTV cameras), amenity=atm",Plugin,Open (ODbL),Plugins → Manage and Install Plugins → QuickOSM
+Worldwide sources,"Objects: buildings, places, roads",Overture Maps,"Global buildings, places (businesses, schools, hospitals and more), addresses and roads as GeoParquet; mostly CDLA Permissive v2",Download,Open,https://docs.overturemaps.org/getting-data
+Worldwide sources,"Objects: buildings, places, roads",GeoParquet Downloader (QGIS plugin),"Pulls Overture data for your map view straight into QGIS, saved as GeoPackage if needed",Plugin,Open,Plugins → Manage and Install Plugins
+Worldwide sources,Street-level imagery,Mapillary,"Crowd-sourced street-level photos, CC BY-SA, with capture dates",Web / API,Account (free token),https://www.mapillary.com
+Worldwide sources,Street-level imagery,Mapillary Click Preview (QGIS plugin),"Click the map to see the nearest Mapillary photo, filter by year",Plugin,Account,Plugins → Manage and Install Plugins
+Worldwide sources,Street-level imagery,Panoramax,"Federated open street-level imagery, no account needed",Web,Open,https://panoramax.fr
+Worldwide sources,Events,NASA FIRMS,"Satellite fire and hotspot detections worldwide, updated every 15 minutes, with history",WMS / WFS / Download,Account (free MAP_KEY),https://firms.modaps.eosdis.nasa.gov/map
